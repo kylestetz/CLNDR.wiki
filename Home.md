@@ -4,7 +4,7 @@
     1. `package.json`
     2. Top of `src/clndr.js`
 
-2. Add a changelog entry to `README.md`
+2. Add a changelog entry to `CHANGELOG.md`
 
 3. Run:
    ```
